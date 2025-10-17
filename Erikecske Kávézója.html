@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erikecske Kávézója</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="bi bi-cup-hot-fill"></i> Erikecske Kávézója</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#rolunk">Rólunk</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kinálat">Kínálatunk</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galeria">Galéria</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kapcsolat">Kapcsolat</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    </header>
+
+  
+    <section class="hero-section">
+        <div class="container">
+            <h1>Ahol a bestiák és az úriemberek nyugodtan kávéznak</h1>
+            <p>Fedezd fel Erikecske egyedi kávéit</p>
+            <a href="#kinálat" class="btn btn-primary hero-btn">Kostóld meg mind!</a>
+        </div>
+    </section>
+
+   
+    <section id="rolunk">
+        <div class="container">
+            <h2 class="section-title">Rólunk</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://welovebudapest.com/i/9d/orientcafe-20220322-forgacszsuzsi-45.exact1980w.jpg" alt="Kávézó belseje" class="about-image">
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-text">
+                        <p>Üdvözlünk a Erikecske Kávézójában! 2001 óta büszkén üzemeltetjük a Naprendszer legakusztikusabb kávézóját, itt bármi amit veszel adrenalint ad.</p>
+                        
+                        <p>Filozófiánk: csak a legjobb baristák készíthetnek kávét, emelett rengeteg más ételt is kínálunk, hogy az emberek ne csak kávézni jöjjenek, hanem azért is, hogy elérjék a napi protein mennyiségüket.</p>
+
+                        <p>Szakácsaink az Univerzum minden szegletéből származnak, és csak a legjobbakat vesszük fel. Mi nem csak kávékat árulunk, hanem egy élményt is, mi megfejtük neked az élet értelmét is!</p>
+                        
+                        <p>Gyere el, ismerd meg Erikecske mesterműveit, a Naprendszer legjobb kávéit!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="kinálat">
+        <div class="container">
+            <h2 class="section-title">Kínálatunk</h2>
+            <div class="row g-4">
+           
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <img src="https://digitalcontent.api.tesco.com/v2/media/ghs/3d3adbec-f652-441c-aa14-8fbb15cf45c0/85c5f739-e7e8-4b95-88ef-7cb021e459e9_1694167635.jpeg?h=960&w=960" class="card-img-top" alt="Hell Coffee Latte">
+                        <div class="card-body">
+                            <h5 class="card-title">Hell Coffee Latte</h5>
+                            <p class="card-text">Fincsa Hell kávé.</p>
+                            <p class="product-price">670 Ft</p>
+                        </div>
+                    </div>
+                </div>
+                
+              
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <img src="https://ecofamily.hu/media/mf_webp/png/media/catalog/product/5/0/5061013946124_sti1_1.webp" class="card-img-top" alt="White Monster">
+                        <div class="card-body">
+                            <h5 class="card-title">White Monster</h5>
+                            <p class="card-text">Nagyon finom maszkulin White Monster.</p>
+                            <p class="product-price">990 Ft</p>
+                        </div>
+                    </div>
+                </div>
+                
+            
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <img src="data:image/jpeg;base64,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" class="card-img-top" alt="Pink Monster">
+                        <div class="card-body">
+                            <h5 class="card-title">Monster Lányoknak</h5>
+                            <p class="card-text">Incsifincsi rózsaszínű monster.</p>
+                            <p class="product-price">1190 Ft</p>
+                        </div>
+                    </div>
+                </div>
+                
+          
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <img src="https://burgerking.hu/app/uploads/2024/09/BaconKing_690x387px.png" class="card-img-top" alt="Erik Burger">
+                        <div class="card-body">
+                            <h5 class="card-title">Erikecske Specialítása</h5>
+                            <p class="card-text">Erik baba kedvenc hamburgere, sok hús, sok zsír.</p>
+                            <p class="product-price">2490 Ft</p>
+                        </div>
+                    </div>
+                </div>
+                
+            
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <img src="https://burgerking.hu/app/uploads/2024/09/CrispyChicken_690x387px.png" class="card-img-top" alt="Queen Burger">
+                        <div class="card-body">
+                            <h5 class="card-title">Bébi baba burgere</h5>
+                            <p class="card-text">Csirkehúsos, zöldséges hamburger.</p>
+                            <p class="product-price">1490 Ft</p>
+                        </div>
+                    </div>
+                </div>
+                
+            
+                <div class="col-lg-4 col-md-6">
+                    <div class="card product-card">
+                        <img src="https://sugargeekshow.com/wp-content/uploads/2022/12/french_macarons_featured4.jpg" class="card-img-top" alt="Macaron">
+                        <div class="card-body">
+                            <h5 class="card-title">Macaron</h5>
+                            <p class="card-text">Öt darab atom finom rózsaszín makaroni.</p>
+                            <p class="product-price">3990 Ft</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <div class="container">
+            <h2 class="section-title">Galéria</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://images.axios.com/-FDCuxCi7fuUj2Ro4no6KH7ZA28=/0x247:5106x3119/1920x1080/2025/07/13/1752391703575.jpg?w=3840" class="gallery-img" alt="Lányom kedvenc kávéja">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://thumbs.dreamstime.com/b/burning-coffee-beans-cup-flame-fresh-brown-background-110137807.jpg" class="gallery-img" alt="Bestiák kávéja">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://coffeeconnection.com.au/cdn/shop/articles/health-benefits-of-cappuccino-coffee-908368.jpg?v=1748601688" class="gallery-img" alt="Profi barista kávé">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://img.freepik.com/premium-photo/handsome-muscular-man-with-cup-coffee-his-hands_1308175-80638.jpg" class="gallery-img" alt="Átlagos bestia reggeli rutinja">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Cheeseburger.jpg/1200px-Cheeseburger.jpg" class="gallery-img" alt="Incsifincsi hamburger">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://www.ballitolifestylecentre.co.za/wp-content/uploads/2024/07/Zaras-Phillio-scaled.jpg" class="gallery-img" alt="Szorgalmas dolgozók">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <div class="modal fade" id="imageModal1" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-body p-0">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200" class="img-fluid" alt="Kávé készítés">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <section id="kapcsolat">
+        <div class="container">
+            <h2 class="section-title">Kapcsolat</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <h4 class="mb-4">Elérhetőségeink</h4>
+                        <div class="contact-info-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <strong>Cím:</strong> 1051 Budapest, Terror utca 67.
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <strong>Telefon:</strong> +36 1 192 6769
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <strong>Email:</strong> info@erikecskekavezo.hu
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="bi bi-clock-fill"></i>
+                            <strong>Nyitvatartás:</strong>
+                            <ul class="mt-2" style="list-style: none; padding-left: 0;">
+                                <li>Hétfő - Péntek: 7:00 - 22:00</li>
+                                <li>Szombat: 8:00 - 20:00</li>
+                                <li>Vasárnap: 8:00 - 20:00</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-form">
+                        <h4 class="mb-4">Üzenjen nekünk!</h4>
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Név</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                                    <input type="text" class="form-control" id="name" placeholder="Az Ön neve">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email cím</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+                                    <input type="email" class="form-control" id="email" placeholder="pelda@email.com">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Üzenet</label>
+                                <textarea class="form-control" id="message" rows="5" placeholder="Ide írhatja az üzenetét."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn w-100">Küldés</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-icons mb-3">
+                <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            </div>
+            <p class="mb-0">&copy; 2001 Erikecske Kávézója. Minden jog fenntartva.</p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
